@@ -1,0 +1,3 @@
+#### `refleksi.md`
+```markdown
+Risiko kualitas paling penting pada fitur pengajuan PresenGo adalah input yang tidak valid lolos ke alur penyimpanan atau tombol simpan ditekan berulang sehingga menghasilkan duplikasi data maupun kebocoran detail error. Mitigasi yang dipilih adalah menambahkan validasi form/helper yang teruji, memasang guard status pengiriman (`_sedangMengirim`) pada tombol simpan dengan pesan error aman, serta menjalankan `flutter analyze` dan `flutter test` sebagai uji regresi. Hal yang masih perlu diperbaiki adalah menguji perilaku izin kamera langsung pada perangkat mobile fisik serta mengintegrasikan pengujian dengan respons backend aktual.
