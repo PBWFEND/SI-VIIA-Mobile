@@ -1,0 +1,9 @@
+# Spesifikasi Validasi Input — PresenGo (Pertemuan 12)
+
+| Input | Aturan Client (Flutter) | Pemeriksaan Server / Backend | Pesan Error |
+| :--- | :--- | :--- | :--- |
+| Nama pengaju / anggota | `trim()` tidak kosong; panjang maksimal 100 karakter. | Verifikasi tipe string, panjang/karakter, dan kesesuaian identitas anggota terdaftar. | `Nama wajib diisi (tidak boleh kosong atau hanya spasi).` / `Nama maksimal 100 karakter.` |
+| Email kontak | `trim()` tidak kosong; format email valid; maksimal 120 karakter. | Validasi format, keunikan/status akun aktif, dan hak akses organisasi. | `Email wajib diisi.` / `Format email tidak valid (contoh: nama@organisasi.ac.id).` |
+| Tanggal kegiatan | Format `YYYY-MM-DD`, tanggal kalender valid, dan berada dalam rentang tanggal yang diizinkan. | Validasi zona waktu, periode kegiatan aktif, dan aturan jadwal/kuota di sisi server. | `Format tanggal harus YYYY-MM-DD (contoh: 2026-12-05).` / `Tanggal harus berada dalam rentang ...` |
+| File lampiran foto | Opsional (`XFile?`); jika ada, format gambar (`jpg`, `jpeg`, `png`, `webp`) dan ukuran maksimal 5 MB. | Pemeriksaan MIME/signature file sebenarnya, batas ukuran server, dan penyimpanan aman objek berkas. | `Format lampiran harus JPG, JPEG, PNG, atau WEBP.` / `Ukuran lampiran melebihi batas 5 MB.` |
+| Token / sesi autentikasi | Memeriksa keberadaan sesi aktif sebelum mengirim aksi; menghapus token saat logout. | Memverifikasi keaslian, masa berlaku token (401), dan otorisasi peran/hak akses (403). | `Sesi tidak valid atau telah berakhir. Silakan masuk kembali.` / `Akun tidak memiliki hak akses untuk melakukan aksi ini.` |
