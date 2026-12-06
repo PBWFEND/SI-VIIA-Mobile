@@ -1,0 +1,16 @@
+﻿PS> flutter build web
+Compiling lib\main.dart for the Web...
+Wasm dry run succeeded. Consider building and testing your application with the `--wasm` flag.
+Use --no-wasm-dry-run to disable these warnings.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 11448 bytes (99.3% reduction).
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 1472 bytes (99.4% reduction).
+Compiling lib\main.dart for the Web...                            241.1s
+√ Built build\web
+
+PS> flutter analyze
+Analyzing pab_p1_230660221093...
+No issues found! (ran in 6.7s)
+
+PS> flutter test
+...
+00:21 +45: All tests passed!
