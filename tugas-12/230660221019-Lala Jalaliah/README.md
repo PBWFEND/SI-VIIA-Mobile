@@ -16,14 +16,15 @@ Aplikasi ini dibuat menggunakan Flutter dan Dart untuk membantu pengelolaan sura
 - `image_picker` untuk pengambilan foto.
 
 ## Cara Menjalankan
+
 Jalankan perintah berikut dari folder proyek:
 
+```bash
 flutter pub get
-
 flutter analyze
-
+flutter test
 flutter run -d chrome
-
+```
 ## Keamanan dan Validasi
 - Judul dan pengirim wajib diisi serta dibatasi maksimal 100 karakter.
 - Status surat harus sesuai pilihan yang tersedia.

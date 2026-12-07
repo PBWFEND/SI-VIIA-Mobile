@@ -1,4 +1,5 @@
-﻿# Refleksi
+﻿#  Refleksi Tugas 12 — Validasi dan Keamanan Praktis
+
 
 Risiko yang dapat terjadi pada aplikasi ini adalah pengguna memasukkan data yang tidak sesuai, ukuran foto terlalu besar, dan penggunaan fitur kamera tanpa izin yang tepat.
 

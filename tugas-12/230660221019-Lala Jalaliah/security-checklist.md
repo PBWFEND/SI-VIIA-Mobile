@@ -14,9 +14,9 @@ Checklist keamanan dan validasi aplikasi Pengelolaan Surat Masuk UKM.
 | 8 | Permintaan API memiliki batas waktu | Selesai | Timeout 10 detik pada service API |
 | 9 | Token autentikasi disimpan secara aman | Tidak diperlukan | Aplikasi belum menggunakan autentikasi atau token |
 | 10 | Password tidak ditulis di dalam kode | Selesai | Aplikasi tidak menggunakan password |
-| 11 | Penanganan kesalahan pengambilan foto | Perlu diuji | Pengujian kamera berhasil, tetapi kondisi gagal atau akses ditolak belum diuji |
+| 11 | Penanganan kesalahan pengambilan foto | Sebagian | Pengujian kamera berhasil, tetapi kondisi gagal atau akses ditolak belum diuji pada Tugas 12 |
 | 12 | Izin kamera digunakan sesuai kebutuhan | Selesai | Kamera digunakan ketika pengguna memilih fitur pengambilan foto |
-| 13 | Ukuran foto maksimal 5 MB | Diterapkan, belum diuji | Pemeriksaan ukuran foto pada `lib/services/foto_service.dart` |
+| 13 | Ukuran foto maksimal 5 MB | Sebagian | Pemeriksaan ukuran foto tersedia pada `lib/services/foto_service.dart`, tetapi belum diuji |
 
 ## Catatan Keamanan
 
