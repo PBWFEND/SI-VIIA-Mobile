@@ -1,0 +1,15 @@
+# Checklist Pemeriksaan UI/UX — Candidate Release (`1.0.0-rc.1`)
+
+- **Nama:** Nisa Rahmawati
+- **NIM:** 230660221023
+- **Kelas:** SI-VIIA
+
+| No. | Pemeriksaan | Sebelum | Sesudah | Bukti |
+|:---:|:------------|:--------|:--------|:------|
+| 1 | Warna dan tipografi dari tema | Warna biru dan gaya teks ditulis manual (*hardcoded* `Colors.blue.shade800`, `TextStyle(fontSize: ...)`) pada masing-masing widget halaman. | Seluruh warna dan ukuran teks mengambil token dari `Theme.of(context).colorScheme` dan `Theme.of(context).textTheme` secara konsisten. | `lib/main.dart` dan `lib/pages/halaman_daftar_peminjaman.dart` |
+| 2 | Hierarki judul, informasi, dan aksi | Judul buku, NIM peminjam, dan status ditampilkan berdekatan dengan bobot teks yang seragam sehingga sulit dipindai cepat. | Judul buku menggunakan `titleSmall` tebal, identitas mahasiswa menggunakan `bodySmall`, status dipisahkan dalam `Chip`, dan tombol utama menggunakan `FilledButton`. | `lib/pages/halaman_detail_peminjaman.dart` |
+| 3 | Tata letak pada lebar 400 piksel | Pada lebar `400 px` (ponsel), barisan filter status berpotensi terpotong di tepi kanan layar dan elemen kartu terasa sempit. | Menggunakan `ListView` 1 kolom dengan `SingleChildScrollView` horizontal untuk filter chip serta `Wrap` untuk badge status agar bebas *overflow* pada lebar `400 px`. | `LayoutBuilder` pada `lib/pages/halaman_daftar_peminjaman.dart` |
+| 4 | Tata letak pada lebar 900 piksel | Pada lebar `900 px` (web/tablet), daftar kartu melebar penuh satu baris layar sehingga menyisakan ruang kosong berlebih. | Menggunakan `LayoutBuilder` (`maxWidth >= 700`) untuk menampilkan `GridView` 2 kolom di halaman daftar serta `ConstrainedBox(maxWidth: 720)` di halaman detail dan form. | `lib/pages/halaman_daftar_peminjaman.dart` & `halaman_detail_peminjaman.dart` |
+| 5 | Keadaan memuat, kosong, dan gagal | Kondisi hasil filter kosong hanya menampilkan area putih tanpa penjelasan maupun tombol pemulihan filter. | Memisahkan tampilan `CircularProgressIndicator` saat memuat, tampilan ikon + tombol `Tampilkan Semua` saat kosong, dan tombol `Coba Lagi` saat gagal. | Method `_bangunKontenUtama` pada `halaman_daftar_peminjaman.dart` |
+| 6 | Target sentuh minimal 48 piksel | Tombol aksi formulir dan tombol unggah berkas memakai tinggi bawaan (< 48 px) sehingga kurang nyaman pada layar sentuh. | Seluruh tombol (`FilledButton`, `OutlinedButton`, `IconButton`) diatur dengan `minimumSize: Size(..., 48)` dan `ChoiceChip` memakai `MaterialTapTargetSize.padded`. | `lib/pages/halaman_pengajuan_berkas.dart` & `halaman_daftar_peminjaman.dart` |
+| 7 | Label ikon dan kontras teks | Ikon navigasi kartu (`chevron_right`) dan tombol refresh belum dilengkapi label semantik serta kontras badge masih manual. | Menambahkan `tooltip: 'Muat Ulang Data API'` pada `IconButton`, `semanticLabel: 'Buka Detail'` pada ikon panah kartu, dan kontras pasangan warna Material 3. | `lib/pages/halaman_daftar_peminjaman.dart` |
