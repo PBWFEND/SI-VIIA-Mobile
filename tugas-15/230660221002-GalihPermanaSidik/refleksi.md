@@ -1,0 +1,3 @@
+# Refleksi
+
+Hasil pengujian yang paling penting adalah bug tombol "Buat Laporan" yang tidak membuka form, karena `flutter analyze` bersih sehingga bug itu baru terlihat saat aplikasi benar-benar dijalankan, dan itu mengajarkan bahwa analisis statis tidak menggantikan pengujian alur. Dari sepuluh kebutuhan, hanya satu yang selesai, empat baru sebagian, dan lima belum ada, termasuk F-04 yang berprioritas Must, ditambah data yang hilang saat aplikasi ditutup dan empat uji manual terakhir yang saya catat tanpa angka maupun tangkapan layar. Sebelum UAS saya akan mengerjakan penyimpanan lokal permanen dan fitur laporan serupa (F-04) lebih dulu, lalu mengulang uji foto, waktu, dan jumlah langkah dengan angka yang tercatat.

@@ -1,0 +1,4 @@
+Flutter 3.48.0-0.5.pre ΓÇó channel beta ΓÇó https://github.com/flutter/flutter.git
+Framework ΓÇó revision c9306d5b2e (3 months ago) ΓÇó 2026-09-09 14:02:41 -0700
+Engine ΓÇó hash aff4b9780ffb288258c26c3196e66d79f9c2550f (revision e2149387c6) (3 months ago) ΓÇó 2026-08-31 23:16:20.000Z
+Tools ΓÇó Dart 3.14.0 (build 3.14.0-95.2.beta) ΓÇó DevTools 2.61.0-dev.0

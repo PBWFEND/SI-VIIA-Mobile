@@ -1,0 +1,5 @@
+00:00 +0: loading C:/Users/Galskyy/Downloads/tugas-14-230660221002-galih-permana-sidik/230660221002-galih-permana-sidik/test/aksesibilitas_test.dart
+00:00 +0: daftar memenuhi pedoman aksesibilitas
+00:09 +1: detail memenuhi pedoman aksesibilitas
+00:11 +2: form memenuhi pedoman aksesibilitas
+00:12 +3: All tests passed!
