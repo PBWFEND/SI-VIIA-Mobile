@@ -1,5 +1,4 @@
-
-import 'dart:typed_data';
+﻿import 'dart:typed_data';
 
 import 'package:image_picker/image_picker.dart';
 
@@ -19,8 +18,8 @@ class FotoProdukService {
       }
 
       return await foto.readAsBytes();
-    } catch (e) {
-      throw Exception('Gagal memilih foto produk: $e');
+    } catch (_) {
+      throw Exception('Gagal memilih foto produk. Silakan coba kembali.');
     }
   }
 }
