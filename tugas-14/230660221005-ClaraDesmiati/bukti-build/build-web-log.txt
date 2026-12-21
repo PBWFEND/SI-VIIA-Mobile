@@ -1,0 +1,14 @@
+BUKTI BUILD WEB - TUGAS 14
+Nama: Clara Desmiati
+NIM: 230660221005
+Kelas: SI-VIIA
+Aplikasi: SIAngkut
+
+Perintah:
+flutter build web --release
+
+Hasil:
+v Built build\web
+
+Status: BERHASIL
+Catatan: Build dilakukan pada project Tugas 13 yang telah diperbarui untuk integrasi Tugas 14.
