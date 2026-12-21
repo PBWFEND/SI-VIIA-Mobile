@@ -1,0 +1,5 @@
+flowchart LR
+	A["Aplikasi Mobile Absensi<br>(Flutter)"] -->|"HTTP Request<br>(JSON: absen masuk/pulang, pengajuan izin)"| B["Backend Absensi DAMRI<br>(REST API)"]
+	B -->|"Query atau perubahan data<br>(simpan dan ambil data kehadiran)"| C[("Database Kepegawaian<br>dan Absensi")]
+	C -->|"Data hasil query"| B
+	B -->|"HTTP Response<br>(JSON: status absen, riwayat, status izin)"| A
