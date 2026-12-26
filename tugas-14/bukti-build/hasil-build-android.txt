@@ -1,0 +1,18 @@
+HASIL BUILD DAN PENGUJIAN APK ANDROID
+
+1. Build APK Debug
+   Status: Berhasil
+
+2. Instalasi dan pengujian APK Debug pada Samsung Galaxy A03s
+   Status: Berhasil
+
+3. Build APK Release
+   Status: Berhasil
+   Ukuran: 49,3 MB
+   Lokasi: build\app\outputs\flutter-apk\app-release.apk
+
+4. Instalasi dan pengujian APK Release pada Samsung Galaxy A03s
+   Status: Berhasil
+
+Kesimpulan:
+Aplikasi berhasil dibangun, dipasang, dan diuji pada perangkat Android.
