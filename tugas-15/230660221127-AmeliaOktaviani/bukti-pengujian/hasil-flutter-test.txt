@@ -1,0 +1,12 @@
+﻿HASIL FLUTTER TEST
+Tanggal: 26 Desember 2026
+Project: Penjualan Warung
+
+Perintah:
+flutter test
+
+Hasil:
+00:49 +9: All tests passed!
+
+Keterangan:
+Seluruh 9 pengujian otomatis berhasil dijalankan.
