@@ -1,0 +1,12 @@
+﻿HASIL FLUTTER ANALYZE
+Tanggal: 26 Desember 2026
+Project: Penjualan Warung
+
+Perintah:
+flutter analyze
+
+Hasil:
+No issues found!
+
+Keterangan:
+Pemeriksaan kode Flutter berhasil dijalankan tanpa menemukan masalah.
