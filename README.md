@@ -68,20 +68,20 @@
       <sub>Mahasiswa</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/ameliaoktaviani">
-        <img src="https://avatars.githubusercontent.com/u/203069235?v=4&s=200" width="100px;" alt="ameliaoktaviani"/><br>
-        <sub><b>ameliaoktaviani</b></sub>
-      </a><br>
-      <sub>230660221127</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <a href="https://github.com/230660221010">
         <img src="https://avatars.githubusercontent.com/u/202970202?v=4&s=200" width="100px;" alt="230660221010"/><br>
         <sub><b>Dede Dian Permana</b></sub>
       </a><br>
       <sub>230660221010</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/ameliaoktaviani">
+        <img src="https://avatars.githubusercontent.com/u/203069235?v=4&s=200" width="100px;" alt="ameliaoktaviani"/><br>
+        <sub><b>ameliaoktaviani</b></sub>
+      </a><br>
+      <sub>230660221127</sub>
     </td>
     <td align="center">
       <a href="https://github.com/nisa230660221023">
@@ -130,11 +130,11 @@
       <sub>230660221101</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/230660221026">
-        <img src="https://avatars.githubusercontent.com/u/203064744?v=4&s=200" width="100px;" alt="230660221026"/><br>
-        <sub><b>Wendi Feriyanda</b></sub>
+      <a href="https://github.com/230660221107">
+        <img src="https://avatars.githubusercontent.com/u/207981099?v=4&s=200" width="100px;" alt="230660221107"/><br>
+        <sub><b>230660221107</b></sub>
       </a><br>
-      <sub>230660221026</sub>
+      <sub>230660221107</sub>
     </td>
     <td align="center">
       <a href="https://github.com/230660221005">
@@ -146,6 +146,13 @@
   </tr>
   <tr>
     <td align="center">
+      <a href="https://github.com/230660221026">
+        <img src="https://avatars.githubusercontent.com/u/203064744?v=4&s=200" width="100px;" alt="230660221026"/><br>
+        <sub><b>Wendi Feriyanda</b></sub>
+      </a><br>
+      <sub>230660221026</sub>
+    </td>
+    <td align="center">
       <a href="https://github.com/BillyApandisastra230660221112">
         <img src="https://avatars.githubusercontent.com/u/203065988?v=4&s=200" width="100px;" alt="BillyApandisastra230660221112"/><br>
         <sub><b>Billy Apandisastra</b></sub>
@@ -153,11 +160,27 @@
       <sub>230660221112</sub>
     </td>
     <td align="center">
+      <a href="https://github.com/KomarHendra">
+        <img src="https://avatars.githubusercontent.com/u/61999661?v=4&s=200" width="100px;" alt="KomarHendra"/><br>
+        <sub><b>KomarHendra</b></sub>
+      </a><br>
+      <sub>230660221026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
       <a href="https://github.com/ferry">
         <img src="https://avatars.githubusercontent.com/u/28897?v=4&s=200" width="100px;" alt="ferry"/><br>
         <sub><b>ferry</b></sub>
       </a><br>
-      <sub>230660221101</sub>
+      <sub>230660221026</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Fadil2626">
+        <img src="https://avatars.githubusercontent.com/u/108223523?v=4&s=200" width="100px;" alt="Fadil2626"/><br>
+        <sub><b>Fadil2626</b></sub>
+      </a><br>
+      <sub>230660221110</sub>
     </td>
   </tr>
 </table>
