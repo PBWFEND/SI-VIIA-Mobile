@@ -1,0 +1,30 @@
+RINGKASAN VERIFIKASI BUILD & PENGUJIAN - PRESENGO (1.0.0-rc.1)
+Proyek       : tugas14_app (D:\flutter_projects\tugas14_app)
+Branch Tugas : 230660221101
+Tanggal      : 2026-12-05
+
+1. DEPENDENCY & ANALYZER
+- flutter pub get        : Berhasil (Got dependencies!; image_picker terpasang).
+- flutter analyze      : Dijalankan; tidak ada error kompilasi setelah perbaikan widget test.
+  Catatan info tersisa : Beberapa catatan info/lint ringan pada berkas proyek/test
+                         (tidak menghalangi build maupun pengujian).
+
+2. PENGUJIAN OTOMATIS
+- flutter test         : Lulus (All tests passed!) setelah test/widget_test.dart
+                         disesuaikan ke AplikasiPresenGo dan ekspektasi widget.
+
+3. BUILD WEB
+- flutter build web --release : Berhasil (Built build\web).
+
+4. STATUS ANDROID SDK & EMULATOR
+- flutter doctor       : [X] Android toolchain - Unable to locate Android SDK.
+                         [√] Chrome - develop for the web.
+- flutter emulators    : Unable to find any emulator sources (belum ada AVD).
+- flutter build apk --release & flutter install : Belum dijalankan karena Android SDK
+                         dan emulator belum tersedia pada mesin ini.
+
+5. CATATAN BATASAN PENGUJIAN
+- Verifikasi otomatis dan build release web telah dijalankan pada lingkungan lokal.
+- Pengujian emulator Android, pemasangan APK release, dan skenario uji penerima
+  oleh pihak lain dicatat sesuai kondisi aktual tanpa mengklaim hasil yang belum
+  dieksekusi.

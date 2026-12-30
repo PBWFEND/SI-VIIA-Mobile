@@ -1,0 +1,23 @@
+BUKTI PENGUJIAN & VERIFIKASI PROYEK - PRESENGO (1.0.0-rc.1)
+Proyek       : tugas14_app
+Branch       : 230660221101
+Tanggal      : 2026-12-05
+
+1. flutter pub get
+- Berhasil mengunduh dependensi termasuk image_picker.
+
+2. flutter analyze
+- Berjalan tanpa error kompilasi setelah penyesuaian test/widget_test.dart.
+- Masih terdapat beberapa catatan info/lint ringan pada berkas proyek.
+
+3. flutter test
+- Lulus (All tests passed!) untuk skenario tampilan halaman utama & data awal serta navigasi ke form pengajuan.
+
+4. flutter build web --release
+- Berhasil menghasilkan build web release (Built build\web).
+
+5. flutter doctor & flutter emulators
+- Flutter (Channel stable, 3.50.1) dan Chrome terdeteksi.
+- Android toolchain: Unable to locate Android SDK.
+- Emulator: Unable to find any emulator sources.
+- Pengujian emulator Android dan build APK release belum dilakukan karena SDK/emulator belum tersedia.

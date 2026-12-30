@@ -1,0 +1,3 @@
+#### `refleksi.md`
+```markdown
+Risiko integrasi paling penting pada project adalah inkonsistensi data dan status antarhalaman serta ketidaksesuaian tata letak saat lebar layar berubah. Mitigasi yang dipilih adalah menyatukan model `PengajuanPresensi` dan status `StatusPengajuan` pada satu repository, memisahkan keadaan antarmuka secara jelas, serta menerapkan tata letak responsif berbasis `LayoutBuilder` dengan target sentuh minimal 48. Hal yang masih perlu diperbaiki adalah menghubungkan repository ke backend persisten dan menjalankan verifikasi penuh pada emulator Android serta skenario uji penerima oleh penguji lain.
