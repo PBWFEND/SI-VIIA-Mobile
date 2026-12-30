@@ -1,0 +1,3 @@
+#### `refleksi.md`
+```markdown
+Risiko keamanan paling penting pada project adalah mengandalkan validasi sisi client saja, mengirimkan data sesi tanpa HTTPS, serta mengekspos token atau meminta izin kamera sejak awal aplikasi dibuka. Mitigasi yang dipilih adalah menerapkan validator input di Flutter (`Form` dan `ValidasiPresensiHelper`), merancang pengiriman melalui endpoint HTTPS dengan penghapusan token saat logout serta permintaan izin kamera hanya saat tombol ditekan, sambil menjaga server tetap sebagai pemeriksa otoritatif. Hal yang masih perlu diperbaiki adalah menghubungkan validasi dan penanganan status autentikasi (`401`/`403`) secara penuh ke backend aktual serta menguji izin dan penyimpanan aman pada perangkat mobile fisik.

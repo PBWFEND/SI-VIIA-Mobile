@@ -1,0 +1,32 @@
+BUKTI VERIFIKASI AKHIR PROJECT - PRESENGO (FINAL RELEASE / UAS M10)
+Nama         : Amelia Putri Latifah
+NIM          : 230660221101
+Kelas        : SI-VIIA
+Repository   : SI-VIIA-Mobile
+Branch       : 230660221101
+Folder Tugas : UAS-16
+Tanggal Uji  : 2026-12-05
+
+1. DEPENDENCY & STATIC ANALYSIS
+- flutter pub get   : Berhasil (dependensi termasuk image_picker terpasang).
+- flutter analyze : Tanpa error dan tanpa warning pada kode maupun test;
+                    hanya catatan info depresiasi bawaan SDK (tidak menghalangi build/test).
+
+2. PENGUJIAN OTOMATIS (flutter test)
+- Hasil akhir       : 00:04 +3: All tests passed!
+- TC-01 (Lulus)     : Menampilkan halaman utama PresenGo, judul daftar, item awal
+                      (Rapat BPH Mingguan), dan tombol Ajukan tanpa overflow.
+- TC-02 (Lulus)     : Membuka Form Pengajuan Kegiatan, menggulir ke Simpan Pengajuan,
+                      dan menampilkan pesan "Judul kegiatan wajib diisi." saat kosong.
+- TC-03 (Lulus)     : Mengubah status kehadiran item dari "Segera • PG-101" menjadi
+                      "Selesai • PG-101" langsung dari daftar.
+
+3. BUILD & TARGET PERANGKAT
+- Browser (Chrome)  : Berhasil dijalankan dan menampilkan UI gabungan akhir dengan
+                      data pemohon Amelia Putri Latifah & email 230660221101@student.unsap.ac.id.
+- Build web release : Berhasil menghasilkan build web release pada verifikasi sebelumnya.
+- flutter doctor    : Flutter 3.50.1 (channel stable) dan Chrome terdeteksi;
+                      Android SDK belum terpasang pada mesin pengujian.
+- flutter emulators : Tidak ada emulator yang terpasang.
+- TC-04 (Belum diuji): Pengujian emulator/perangkat Android dan build APK release belum
+                       dijalankan karena Android SDK dan emulator belum tersedia.
