@@ -1,0 +1,5 @@
+flowchart LR
+    A[Aplikasi Mobile Kantin] -- "HTTP Request\n(lihat menu, buat pesanan, cek status)" --> B[Backend SI Kantin]
+    B --> C[(Database Kantin)]
+    C --> B
+    B -- "HTTP Response\n(JSON menu, status pesanan, riwayat)" --> A

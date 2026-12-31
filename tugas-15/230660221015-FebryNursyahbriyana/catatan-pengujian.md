@@ -1,0 +1,7 @@
+| ID | Kebutuhan atau fitur | Prasyarat dan data uji | Langkah pengujian | Hasil yang diharapkan | Hasil aktual | Status |
+|:---|:--------------------|:----------------------|:-----------------|:---------------------|:-------------|:------:|
+| TC-01 | Menampilkan daftar pesanan | Internet aktif | Buka aplikasi | Daftar pesanan tampil dari API | Daftar pesanan tampil dengan status "Menunggu" | Lulus |
+| TC-02 | Validasi field wajib | Form terbuka | Kosongkan Nama Mitra & Item Pesanan, klik Kirim | Pesan "Mitra wajib diisi" dan "Item wajib diisi" tampil | Pesan validasi tampil, data tidak dikirim | Lulus |
+| TC-03 | Kirim pesanan baru (POST) | Form terisi valid | Isi data benar, klik Kirim | SnackBar "Pesanan berhasil ditambahkan!" tampil, daftar bertambah | SnackBar tampil, daftar diperbarui | Lulus |
+| TC-04 | Tata letak responsif | Aplikasi terbuka di Chrome | Perkecil jendela sampai lebar < 720px | Tampilan berubah 1 kolom (form pindah ke bawah daftar) | Layout berubah 1 kolom tanpa overflow | Lulus |
+| TC-05 | Penanganan error koneksi | Ubah `_baseUrl` menjadi URL salah | Jalankan ulang aplikasi | Pesan error dan tombol "Coba Lagi" tampil | Pesan error & tombol "Coba Lagi" tampil | Lulus |

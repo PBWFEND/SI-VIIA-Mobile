@@ -1,0 +1,5 @@
+# Refleksi Tugas 10
+
+1. **Bagian tersulit:** Bagian tersulit adalah mencocokkan identifier (`userId`) antar dua list model yang berbeda. Saya harus menggunakan fungsi `firstWhere` dengan `orElse` agar aplikasi tidak *crash* jika ada pesanan yang ID pelanggannya tidak ditemukan di data users.
+2. **Penanganan error/kosong:** Saya membedakan antara state `_pesanError` dan list `_daftar.isEmpty`. Jika data kosong, aplikasi menampilkan teks "Belum ada data", sedangkan jika terjadi error koneksi, aplikasi menampilkan ikon peringatan beserta tombol "Coba Lagi".
+3. **Pemisahan Service:** Service dipisah agar widget UI tidak perlu tahu bagaimana cara `jsonDecode` atau bagaimana `Future.wait` bekerja. Widget hanya memanggil `ambilDataTerintegrasi()` dan menerima hasilnya berupa `List<PesananLengkap>` yang siap ditampilkan.

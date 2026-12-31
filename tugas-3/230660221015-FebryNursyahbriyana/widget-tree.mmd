@@ -1,0 +1,20 @@
+graph TD
+    A[MaterialApp] --> B[HalamanKampusFood]
+    B --> C[Scaffold]
+    C --> D[AppBar: KampusFood]
+    C --> E[Body: Column]
+    
+    E --> F[Padding: Sapaan]
+    E --> G[Padding: Row Ringkasan]
+    G --> H[Expanded: Kotak Keranjang]
+    G --> I[Expanded: Kotak Diproses]
+    G --> J[Expanded: Kotak Selesai]
+    
+    E --> K[Padding: Judul Mitra]
+    E --> L[Expanded: ListView.builder]
+    L --> M[Card]
+    M --> N[ListTile]
+    N --> O[CircleAvatar]
+    N --> P[Text: Nama Mitra]
+    N --> Q[Text: Kategori]
+    N --> R[Container: Status Buka/Tutup]
