@@ -1,0 +1,19 @@
+graph TD
+    A["MaterialApp (title: RuangKita)"] --> B["HalamanDaftarRuang (Scaffold)"]
+    B --> C["AppBar: 'RuangKita'"]
+    B --> D["body: Column"]
+    B --> E["floatingActionButton: +"]
+    
+    D --> F["Padding (Judul Halaman)"]
+    D --> G["Expanded"]
+    
+    G --> H["ListView.builder"]
+    H --> I["Card (per item)"]
+    I --> J["ListTile"]
+    
+    J --> K["leading: Icon(meeting_room)"]
+    J --> L["title: Text(Nama Ruang)"]
+    J --> M["subtitle: Text(Kapasitas)"]
+    J --> N["trailing: Row"]
+    
+    N --> O["Container (Badge Status)"]
